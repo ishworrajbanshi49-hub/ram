@@ -1,0 +1,6 @@
+{
+  "name": "Sky Flight 3D",
+  "description": "50-level 3D airplane flight game with live webcam hand tracking, 5 biomes with dynamic weather & animal sounds, shifting ring colors, gesture guide, and customizable themes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
